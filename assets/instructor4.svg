@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="100%" height="100%" fill="#F0F9FF"/>
+  <circle cx="100" cy="70" r="50" fill="#93C5FD"/>
+  <text x="100" y="120" font-family="Tahoma, Arial" font-size="20" fill="#0F172A" text-anchor="middle">D.W</text>
+</svg>
